@@ -51,6 +51,7 @@ const AdminFooter = () => {
           <div className="footer-column">
             <h3 className="footer-heading">Quick Links</h3>
             <ul className="footer-links">
+              
               <li><Link to="/admin" className="footer-link" onClick={handleLinkClick}>Dashboard</Link></li>
               <li><Link to="/admin/viewbook" className="footer-link" onClick={handleLinkClick}>View Books</Link></li>
               <li><Link to="/admin/addbook" className="footer-link" onClick={handleLinkClick}>Add Books</Link></li>
