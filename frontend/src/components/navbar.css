@@ -6,14 +6,9 @@
     z-index: 1000;
   }
   
-  .navbar-container {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0 1rem;
-  }
+
+
+
   
   
   .navbar-brand {
@@ -23,6 +18,15 @@
     color: white;
     font-weight: bold;
     font-size: 1.2rem;
+  }
+
+    .navbar-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
   }
   
   .logo-icon {
